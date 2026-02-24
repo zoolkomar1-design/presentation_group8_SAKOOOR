@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Impact of Social Media and the Internet on Our Lives</title>
+    <style>
+        /* Import Google Fonts for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #e2e8f0;
+            font-family: 'Open Sans', sans-serif;
+            color: #2d3748;
+        }
+
+        /* Slide Container Setup */
+        .slide {
+            width: 297mm; /* A4 width */
+            height: 210mm; /* A4 height */
+            background-color: #ffffff;
+            margin: 20px auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            page-break-after: always;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            box-sizing: border-box;
+            border-radius: 8px;
+        }
+
+        /* Print Settings to make perfect PDF */
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 0;
+            }
+            body {
+                background-color: #ffffff;
+            }
+            .slide {
+                margin: 0;
+                box-shadow: none;
+                border-radius: 0;
+                width: 100vw;
+                height: 100vh;
+                page-break-after: always;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        /* Title Slide Layout */
+        .title-slide {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            color: white;
+            padding: 40px;
+        }
+
+        .title-slide h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 50px;
+            font-weight: 800;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.2;
+        }
+
+        .title-slide .info-box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px 60px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            width: 80%;
+        }
+
+        .title-slide p {
+            font-size: 22px;
+            margin: 10px 0;
+        }
+
+        .title-slide .names-list {
+            text-align: left;
+            margin-top: 20px;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        /* Regular Content Slide Layout */
+        .content-slide {
+            flex-direction: row;
+        }
+
+        .text-section {
+            flex: 1.2;
+            padding: 60px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .image-section {
+            flex: 0.8;
+            background-color: #edf2f7;
+            position: relative;
+        }
+
+        .image-section img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Typography for Content Slides */
+        .text-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 45px;
+            color: #1a365d;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 5px solid #3182ce;
+            padding-bottom: 15px;
+            display: inline-block;
+        }
+
+        .text-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .text-section li {
+            font-size: 32px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+            position: relative;
+            padding-left: 45px;
+        }
+
+        .text-section li::before {
+            content: '📌';
+            position: absolute;
+            left: 0;
+            font-size: 30px;
+            color: #3182ce;
+        }
+
+        /* Footer for Slides */
+        .slide-footer {
+            position: absolute;
+            bottom: 20px;
+            left: 50px;
+            font-size: 16px;
+            color: #a0aec0;
+            font-weight: 600;
+        }
+
+        /* Print Button */
+        .print-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #e53e3e;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 20px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(229, 62, 62, 0.4);
+            transition: 0.3s;
+            z-index: 1000;
+        }
+
+        .print-btn:hover {
+            background-color: #c53030;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Title & Details -->
+    <div class="slide title-slide">
+        <h1>The Impact of Social Media<br>and the Internet on Our Lives</h1>
+        <div class="info-box">
+            <p style="font-weight: bold; color: #63b3ed;">Presentation Submitted for the Presentation Course</p>
+            
+            <div style="display: flex; justify-content: space-between; margin-top: 30px;">
+                <div class="names-list">
+                    <strong style="color: #90cdf4;">Presented by:</strong><br>
+                    • Mohamed Ahmed Abd El-Wahab<br>
+                    • Ezz El-Din Mostafa Abd El-Sattar Ahmed<br>
+                    • Ahmed Khaled Mohamed Abdo Taha<br>
+                    • Mohamed Ayman<br>
+                    • [Full Name] El-Adawy
+                </div>
+                
+                <div class="names-list" style="text-align: right;">
+                    <strong style="color: #90cdf4;">Supervised by:</strong><br>
+                    Dr. Nehal Mohsen Elhadidi<br><br>
+                    <span style="font-size: 18px; color: #cbd5e0;">
+                    Faculty of Languages and Translation<br>
+                    Credit Program<br>
+                    Cairo University<br>
+                    2026
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 2: Introduction -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>Welcome Everyone!</h2>
+            <ul>
+                <li>Today, we will talk about the internet and social media.</li>
+                <li>They are everywhere in our world.</li>
+                <li>We use them every day, from morning to night.</li>
+                <li>They changed how we live, study, and play.</li>
+            </ul>
+            <div class="slide-footer">Introduction</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1080" alt="Global Network">
+        </div>
+    </div>
+
+    <!-- Slide 3: What is the Internet? -->
+    <div class="slide content-slide">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1080" alt="Technology Servers">
+        </div>
+        <div class="text-section">
+            <h2>What is the Internet?</h2>
+            <ul>
+                <li>The internet is a very big network.</li>
+                <li>It connects computers around the whole world.</li>
+                <li>It is like a giant digital library.</li>
+                <li>It holds all the information we need.</li>
+            </ul>
+            <div class="slide-footer" style="left: unset; right: 50px;">Basic Definitions</div>
+        </div>
+    </div>
+
+    <!-- Slide 4: What is Social Media? -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>What is Social Media?</h2>
+            <ul>
+                <li>Social media means websites and phone apps.</li>
+                <li>Examples are Facebook, YouTube, and WhatsApp.</li>
+                <li>We use them to share photos, videos, and texts.</li>
+                <li>They help us connect with other people easily.</li>
+            </ul>
+            <div class="slide-footer">Basic Definitions</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1080" alt="Social Media Icons">
+        </div>
+    </div>
+
+    <!-- Slide 5: The Good Side 1 -->
+    <div class="slide content-slide">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1080" alt="Man typing on laptop">
+        </div>
+        <div class="text-section">
+            <h2>The Good Side: Learning</h2>
+            <ul>
+                <li>The internet makes learning very fast and easy.</li>
+                <li>We can find answers to our questions in seconds.</li>
+                <li>We can watch free lessons on YouTube.</li>
+                <li>We can read books and articles online for free.</li>
+            </ul>
+            <div class="slide-footer" style="left: unset; right: 50px;">Positive Effects</div>
+        </div>
+    </div>
+
+    <!-- Slide 6: The Good Side 2 -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>The Good Side: Talking</h2>
+            <ul>
+                <li>We can talk to anyone, anywhere in the world.</li>
+                <li>We can send a message in one second.</li>
+                <li>We can make video calls with friends far away.</li>
+                <li>It makes the big world look very small.</li>
+            </ul>
+            <div class="slide-footer">Positive Effects</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1520923642038-b4259acecbd7?q=80&w=1080" alt="Telephones and communication">
+        </div>
+    </div>
+
+    <!-- Slide 7: The Bad Side 1 -->
+    <div class="slide content-slide">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?q=80&w=1080" alt="Clock">
+        </div>
+        <div class="text-section">
+            <h2>The Bad Side: Wasting Time</h2>
+            <ul>
+                <li>Many people spend too much time on their phones.</li>
+                <li>They forget to sleep early.</li>
+                <li>They forget to do their homework or work.</li>
+                <li>This is a big problem called "Internet Addiction".</li>
+            </ul>
+            <div class="slide-footer" style="left: unset; right: 50px;">Negative Effects</div>
+        </div>
+    </div>
+
+    <!-- Slide 8: The Bad Side 2 -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>The Bad Side: Fake News</h2>
+            <ul>
+                <li>Not everything on the internet is true.</li>
+                <li>Some people write lies or false stories.</li>
+                <li>Fake news can make people angry or afraid.</li>
+                <li>We must be smart and check the facts always.</li>
+            </ul>
+            <div class="slide-footer">Negative Effects</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?q=80&w=1080" alt="Data on screen">
+        </div>
+    </div>
+
+    <!-- Slide 9: The Bad Side 3 -->
+    <div class="slide content-slide">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?q=80&w=1080" alt="Abstract Brain">
+        </div>
+        <div class="text-section">
+            <h2>Mental Health Issues</h2>
+            <ul>
+                <li>Social media can make us feel sad sometimes.</li>
+                <li>We look at other people's perfect photos.</li>
+                <li>We might feel our normal life is not good enough.</li>
+                <li>It can cause stress and make us feel lonely.</li>
+            </ul>
+            <div class="slide-footer" style="left: unset; right: 50px;">Negative Effects</div>
+        </div>
+    </div>
+
+    <!-- Slide 10: How to Stay Safe -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>How to Stay Safe?</h2>
+            <ul>
+                <li>Never share your passwords with anyone.</li>
+                <li>Do not talk to strangers online.</li>
+                <li>Think very well before you post a photo.</li>
+                <li>Keep your personal information private.</li>
+            </ul>
+            <div class="slide-footer">Safety & Privacy</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1510511459019-5efa7ae5ca6c?q=80&w=1080" alt="Padlock and Security">
+        </div>
+    </div>
+
+    <!-- Slide 11: The Future -->
+    <div class="slide content-slide">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?q=80&w=1080" alt="Man wearing VR headset">
+        </div>
+        <div class="text-section">
+            <h2>What Will Happen Next?</h2>
+            <ul>
+                <li>The internet will become much faster.</li>
+                <li>We will see more Artificial Intelligence (AI).</li>
+                <li>Virtual Reality (VR) will be very normal.</li>
+                <li>We must learn to use technology in a smart way.</li>
+            </ul>
+            <div class="slide-footer" style="left: unset; right: 50px;">Future Predictions</div>
+        </div>
+    </div>
+
+    <!-- Slide 12: Conclusion -->
+    <div class="slide content-slide">
+        <div class="text-section">
+            <h2>Conclusion</h2>
+            <ul>
+                <li>Technology is just a tool.</li>
+                <li>It is not completely good or completely bad.</li>
+                <li>It only depends on how we choose to use it.</li>
+                <li>Let us use it to build a better future for everyone.</li>
+            </ul>
+            <div class="slide-footer">Final Summary</div>
+        </div>
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1080" alt="Laptop Network connections">
+        </div>
+    </div>
+
+    <!-- Slide 13: End -->
+    <div class="slide title-slide" style="background: linear-gradient(135deg, #2b6cb0 0%, #2c5282 100%);">
+        <h1 style="font-size: 70px;">Thank You!</h1>
+        <p style="font-size: 30px; margin-top: 20px;">Any Questions?</p>
+    </div>
+
+</body>
+</html>
